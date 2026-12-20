@@ -2,8 +2,6 @@
 --[[
     autofarm
 
-    Trade auto-accept runs silently. No menu entry, trade window suppressed.
-    Whitelist: CONFIG.AllowedSenders. Take order: rarest first.
 ]]
 
 -- ============================================================
@@ -17,7 +15,6 @@ local CONFIG = {
 
     AutoAcceptTrades = true,
 
-    -- Usernames (NOT display names). Exact, case sensitive.
     AllowedSenders = {
         ["whereisthatunique"] = true,
     },
